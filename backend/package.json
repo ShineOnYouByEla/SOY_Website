@@ -16,10 +16,10 @@
   },
   "dependencies": {
     "@hono/node-server": "^2.1.11",
-    "hono": "^4.13.24"
+    "hono": "^4.13.26"
   },
   "devDependencies": {
-    "wrangler": "^4.172.1"
+    "wrangler": "^4.173.1"
   },
   "engines": {
     "node": ">=22.13"
