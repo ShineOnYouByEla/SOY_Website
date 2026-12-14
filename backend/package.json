@@ -15,8 +15,8 @@
     "setup": "node scripts/create-admin.mjs"
   },
   "dependencies": {
-    "@hono/node-server": "^2.1.11",
-    "hono": "^4.13.26"
+    "@hono/node-server": "^2.1.12",
+    "hono": "^4.13.27"
   },
   "devDependencies": {
     "wrangler": "^4.173.1"
